@@ -18,6 +18,7 @@
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/Task2_output.PNG)
 
 ## Task3
+
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/Task3_code1.PNG)
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/Task3_code2.PNG)
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/Task3_code3.PNG)
@@ -26,7 +27,7 @@
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/Task3_Output1.PNG)
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/Task3_Output2.PNG)
 
-## Task2
+## Task4
 
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/task4_code1.PNG)
 ![](https://github.com/sandy777deep/PYTHON_WITH_DEEPLEARNING/blob/master/DeepLearning_Lesson4/task4_code2.PNG)
